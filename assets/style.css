@@ -1,0 +1,42 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@1008display=swap'); */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body{
+    transition: 0.4s;
+    /* background-color: black; */
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 30rem;
+    /* height: 15rem; */
+    padding: 10px;
+    background-color: white;
+    border-radius: 6px;
+}
+.color-codes{
+    font-size: 2rem;
+    display: flex;
+    justify-content: space-around;
+}
+.btn{
+    margin-top: 20px;
+    font-size: 1.6rem;
+    width: 100%;
+    height: 50px;
+    border-radius: 6px;
+    background-color: black;
+    color: #fff;
+    border: none;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.541);
+}
